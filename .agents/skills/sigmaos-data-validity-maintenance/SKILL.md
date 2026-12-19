@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-validity-maintenance
-description: Maintain SigmaOS-data-validity (system): data validity model.
+description: "Maintain SigmaOS-data-validity (system): data validity model."
 ---
 
 # SigmaOS-data-validity Maintenance & Parity Skill
